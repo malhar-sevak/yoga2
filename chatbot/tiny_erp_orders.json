@@ -1,0 +1,134 @@
+{
+  "27005184033": {
+    "orders": [
+      {
+        "order_id": "755433652",
+        "customer_name": "uy987 98789",
+        "total": 326.0,
+        "status": "Cancelled",
+        "order_date": "31/08/2024",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "755433675",
+        "customer_name": "uy987 98789",
+        "total": 326.0,
+        "status": "Cancelled",
+        "order_date": "31/08/2024",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "755529206",
+        "customer_name": "uy987 98789",
+        "total": 326.0,
+        "status": "Cancelled",
+        "order_date": "09/09/2024",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "755584455",
+        "customer_name": "uy987 98789",
+        "total": 326.0,
+        "status": "Cancelled",
+        "order_date": "12/09/2024",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "755584513",
+        "customer_name": "uy987 98789",
+        "total": 326.0,
+        "status": "Cancelled",
+        "order_date": "12/09/2024",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "755598428",
+        "customer_name": "uy987 98789",
+        "total": 326.0,
+        "status": "Cancelled",
+        "order_date": "13/09/2024",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "760117519",
+        "customer_name": "uy987 98789",
+        "total": 395.0,
+        "status": "Open",
+        "order_date": "23/02/2026",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "760117806",
+        "customer_name": "uy987 98789",
+        "total": 73.0,
+        "status": "Cancelled",
+        "order_date": "24/02/2026",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "760122189",
+        "customer_name": "Dharmik Patel",
+        "total": 169.0,
+        "status": "Preparing Shipment",
+        "order_date": "26/02/2026",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "760128502",
+        "customer_name": "Dharmik Patel",
+        "total": 254.0,
+        "status": "Open",
+        "order_date": "27/02/2026",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "760132498",
+        "customer_name": "Dharmik Patel",
+        "total": 38.0,
+        "status": "Preparing Shipment",
+        "order_date": "02/03/2026",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "760132505",
+        "customer_name": "Dharmik Patel",
+        "total": 38.0,
+        "status": "Preparing Shipment",
+        "order_date": "03/03/2026",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "760132842",
+        "customer_name": "Dharmik Patel",
+        "total": 38.0,
+        "status": "Cancelled",
+        "order_date": "03/03/2026",
+        "tracking_code": null,
+        "tracking_url": null
+      },
+      {
+        "order_id": "760132851",
+        "customer_name": "Dharmik Patel",
+        "total": 38.0,
+        "status": "Cancelled",
+        "order_date": "03/03/2026",
+        "tracking_code": null,
+        "tracking_url": null
+      }
+    ],
+    "fetched_at": "2026-03-16T16:20:35.137733",
+    "total_orders": 14
+  }
+}
